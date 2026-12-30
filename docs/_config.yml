@@ -1,0 +1,8 @@
+title: Helping AI artist draw my favorite comics
+description: Exploring LoRA post-training on Janus-Pro 7B multimodal model
+url: https://zihuige.github.io
+baseurl: /janus_pro_fine_tuning
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge

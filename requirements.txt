@@ -1,0 +1,10 @@
+# Install a CUDA build of PyTorch and the matching torchvision first.
+torch>=2.8
+torchvision>=0.23
+transformers==4.57.6
+huggingface_hub>=0.34,<1
+peft>=0.17.1,<1
+accelerate>=1.10,<2
+safetensors>=0.5
+numpy>=1.26
+Pillow>=10.1

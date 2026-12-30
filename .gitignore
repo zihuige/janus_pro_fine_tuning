@@ -1,0 +1,22 @@
+# Only the source, tests, README and publication files belong in this checkout.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/janus_lora/
+!/janus_lora/__init__.py
+!/janus_lora/model.py
+!/janus_lora/train.py
+!/janus_lora/sample.py
+!/janus_lora/dpo.py
+!/tests/
+!/tests/test_core.py
+!/docs/
+!/docs/index.md
+!/docs/_config.yml
+!/docs/_layouts/
+!/docs/_layouts/default.html
+!/docs/style.css
+!/docs/images/
+!/docs/images/before.webp
+!/docs/images/fewer-meetings.webp
