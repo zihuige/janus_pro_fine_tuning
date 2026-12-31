@@ -31,8 +31,12 @@ a:focus-visible { outline: 3px solid #af4a31; outline-offset: 4px }
 .author { display: flex; gap: .7em; align-items: center; color: var(--ink); font-size: 19px }
 nav { display: flex; gap: 1.7em }
 article { width: min(720px, 90%); margin: 0 auto }
-.intro, figure.strip { width: min(1000px, 94vw); margin-left: 50%; transform: translateX(-50%) }
-.intro { text-align: center; margin-top: clamp(40px, 5vw, 68px); margin-bottom: 44px }
+.intro {
+  width: min(1000px, 94vw);
+  margin: clamp(40px, 5vw, 68px) 0 44px 50%;
+  transform: translateX(-50%);
+  text-align: center;
+}
 .kicker {
   margin: 0 0 16px;
   color: var(--green);
@@ -53,13 +57,11 @@ p { margin: 1em 0 }
 article > p:first-of-type { font-size: 1.14em; line-height: 1.54 }
 h2 { font-size: clamp(31px, 4vw, 42px); margin: 1.6em 0 .64em }
 h3 { font: 700 1.23em/1.27 var(--sans); letter-spacing: -.02em; margin: 1.85em 0 .66em }
-figure.strip { margin-top: 2.1em; margin-bottom: 2em; scroll-margin: 22px }
+figure.strip { margin: 2.1em 0 2em; scroll-margin: 22px }
 figure a, figure img { display: block; width: 100%; height: auto }
 figure a { cursor: zoom-in }
 figcaption {
-  margin: .85em auto 0;
-  max-width: 720px;
-  width: min(90vw, 720px);
+  margin: .85em 0 0;
   color: var(--muted);
   font: 16px/1.55 var(--sans);
 }
@@ -87,7 +89,6 @@ th { color: var(--ink); background: #e3ecdf; text-align: left }
 td:first-child { min-width: 6em }
 tbody tr:has(td:first-child strong) { background: #edf4e8 }
 #loss-chart { scroll-margin-top: 30px }
-#loss-chart svg { width: 100%; display: block; margin: 2em auto 0; fill: var(--ink); font: 18px var(--sans) }
 #loss-chart + .scroll td:first-child { min-width: 0 }
 #loss-chart + .scroll + p { font: 16px/1.5 var(--sans); color: var(--muted) }
 article > p:last-child { margin: 1.5em auto 2em; border-left: 4px solid var(--green); padding-left: 1em; font-size: 1.18em }
@@ -107,7 +108,6 @@ footer { border-top: 2px solid var(--ink); padding-bottom: 48px }
   table { font-size: 14px }
   td, th { padding: .58em .34em }
   pre { font-size: 15px; padding: 14px }
-  #loss-chart svg { font-size: 21px }
 }
 @media (max-width: 360px) {
   nav a:first-child { display: none }

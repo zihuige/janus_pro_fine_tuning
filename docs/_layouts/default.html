@@ -34,46 +34,6 @@
   </main>
   <footer><a href="https://github.com/zihuige/janus_pro_fine_tuning">View the training code ↗</a><a href="#top">Back to top ↑</a></footer>
   <script>
-    // Read the plotted values from the accessible article table.
-    const chart = document.getElementById("loss-chart");
-    const table = chart.nextElementSibling;
-    if (table && table.tagName === "TABLE") {
-      const rows = Array.from(table.tBodies[0].rows, row =>
-        Array.from(row.cells, cell => cell.textContent.trim()));
-      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-      svg.setAttribute("viewBox", "0 0 660 320");
-      svg.setAttribute("role", "img");
-      svg.setAttribute("aria-label", "Training loss keeps falling. Held-out loss reaches its minimum at epoch 8 and rises steeply after that. Exact values follow in the table.");
-      function mark(tag, attrs, text = "") {
-        const el = document.createElementNS(svg.namespaceURI, tag);
-        for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
-        el.textContent = text;
-        svg.append(el);
-      }
-      const x = i => 53 + i * 94;
-      const y = v => 265 - v * 21;
-      const train = "#146459", held = "#b03d27";
-      mark("rect", { x: x(4) - 19, y: 55, width: 38, height: 210, fill: "#e2eed8" });
-      for (let n = 0; n <= 10; n += 2) {
-        mark("line", { x1: 48, x2: 625, y1: y(n), y2: y(n), stroke: "#d3dcd5" });
-        mark("text", { x: 33, y: y(n) + 6, "text-anchor": "end" }, n);
-      }
-      mark("text", { x: 48, y: 23, "font-weight": 650 }, "Loss per image token");
-      rows.forEach(([epoch], i) => mark("text", { x: x(i), y: 293, "text-anchor": "middle" },
-        i === 0 ? epoch : i === 4 ? "Epoch 8" : epoch));
-      for (const [key, name, color, left] of [[3, "Train", train, 394], [4, "Held out", held, 504]]) {
-        mark("line", { x1: left, x2: left + 24, y1: 17, y2: 17, stroke: color, "stroke-width": 4 });
-        mark("text", { x: left + 32, y: 23 }, name);
-        const points = rows.map((row, i) => [x(i), y(Number(row[key]))])
-                           .filter(point => Number.isFinite(point[1]));
-        mark("polyline", { points: points.map(p => p.join(",")).join(" "), fill: "none",
-          stroke: color, "stroke-width": 3, "stroke-linejoin": "round" });
-        for (const [cx, cy] of points) {
-          mark("circle", { cx, cy, r: 5, fill: color, stroke: "white", "stroke-width": 1.5 });
-        }
-      }
-      chart.append(svg);
-    }
     document.querySelectorAll("article table").forEach(table => {
       const frame = document.createElement("div");
       frame.className = "scroll";

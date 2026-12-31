@@ -4,7 +4,7 @@ Can a general image model learn to draw two familiar office characters, put them
 
 **[Read the illustrated experiment →](https://zihuige.github.io/janus_pro_fine_tuning/)** · [Article source](docs/index.md)
 
-I used one NVIDIA L4 for supervised fine-tuning (SFT) with LoRA, then tried one pass of direct preference optimization (DPO). This is a compact implementation of the training and sampling methods. **Bring your own prepared inputs.** The repository contains no dataset, data preparation scripts, weights, prediction logs or voting records. The two finished illustrations belong to the article.
+I used one NVIDIA L4 for supervised fine-tuning (SFT) with LoRA, then tried one pass of direct preference optimization (DPO). This is a compact implementation of the training and sampling methods. **Bring your own prepared inputs.** The repository contains no dataset, data preparation scripts, weights, prediction logs or voting records. The finished strips, comparisons and loss chart are illustrations for the article.
 
 ## Results at a glance
 
