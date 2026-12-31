@@ -54,7 +54,7 @@ h1 { max-width: 850px; margin: 0 auto; font-size: clamp(43px, 6.2vw, 77px) }
   text-wrap: balance;
 }
 p { margin: 1em 0 }
-article > p:first-of-type { font-size: 1.14em; line-height: 1.54 }
+article > p:first-of-type, article > p:has(> img[alt="visitors"]) + p { font-size: 1.14em; line-height: 1.54 }
 h2 { font-size: clamp(31px, 4vw, 42px); margin: 1.6em 0 .64em }
 h3 { font: 700 1.23em/1.27 var(--sans); letter-spacing: -.02em; margin: 1.85em 0 .66em }
 figure.strip { margin: 2.1em 0 2em; scroll-margin: 22px }

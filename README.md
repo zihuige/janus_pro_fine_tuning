@@ -1,5 +1,7 @@
 # Janus-Pro 7B fine-tuning
 
+![visitors](https://api.visitorbadge.io/api/visitors?path=github.com%2Fzihuige%2Fjanus_pro_fine_tuning&label=visitors&countColor=%23263759)
+
 Can a general image model learn to draw two familiar office characters, put them on the right sides of a desk and still draw a convincing pelican?
 
 **[Read the illustrated experiment →](https://zihuige.github.io/janus_pro_fine_tuning/)** · [Article source](docs/index.md)

@@ -4,6 +4,8 @@ title: "Helping AI artist draw my favorite comics"
 description: "Exploring LoRA post-training on Janus-Pro 7B multimodal model"
 ---
 
+![visitors](https://api.visitorbadge.io/api/visitors?path=zihuige.github.io%2Fjanus_pro_fine_tuning&label=visitors&countColor=%23263759)
+
 I wanted to find out firsthand what it takes to teach a general-purpose model a skill specific to one domain. **How much could I teach it without losing what it already did well?**
 
 I had a modest computing budget and a lifetime of experience sitting in meetings. So I picked office comics.
